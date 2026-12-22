@@ -46,7 +46,7 @@ Installable for other repos (the gate, money parser, cache key and cacheability
 policy are the shared copies):
 
 ```bash
-pip install "dsc @ git+https://github.com/gamai-io/dsc@<commit>"
+pip install "gamai-dsc @ git+https://github.com/gamai-io/dsc@<commit>"
 python3 -c "from dsc.gate import check; from dsc.amount import parse_amount; from dsc.cachepolicy import fresh; print(check('rm -fr /'), fresh('lager 100011'))"
 ```
 

@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dsc"
+name = "gamai-dsc"
 version = "0.1.0"
 description = "DSC — deterministic semantic core: normalize, fingerprints, hard checks, calibrated cache, pre-LLM gate"
 readme = "README.md"
